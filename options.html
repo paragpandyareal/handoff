@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Handoff Settings</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      font-size: 14px;
+      color: #1a1a1a;
+      background: #fafafa;
+      padding: 24px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 20px; font-weight: 700; margin-bottom: 4px; }
+    .subtitle { font-size: 13px; color: #666; margin-bottom: 20px; }
+    label { display: block; font-size: 13px; font-weight: 600; color: #374151; margin-bottom: 6px; }
+    textarea {
+      width: 100%;
+      min-height: 120px;
+      padding: 10px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: inherit;
+      line-height: 1.5;
+      resize: vertical;
+      outline: none;
+    }
+    textarea:focus { border-color: #c96442; }
+    .actions { margin-top: 12px; display: flex; gap: 8px; align-items: center; }
+    button {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn-save { background: #c96442; color: #fff; }
+    .btn-save:hover { background: #b5593a; }
+    .btn-reset { background: #e5e7eb; color: #374151; }
+    .btn-reset:hover { background: #d1d5db; }
+    .status { font-size: 13px; color: #16a34a; }
+  </style>
+</head>
+<body>
+  <h1>Handoff</h1>
+  <p class="subtitle">One-click context carry-over for AI chats</p>
+
+  <label for="prompt">Summary prompt</label>
+  <textarea id="prompt"></textarea>
+
+  <div class="actions">
+    <button class="btn-save" id="save">Save</button>
+    <button class="btn-reset" id="reset">Reset to default</button>
+    <span class="status" id="status"></span>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

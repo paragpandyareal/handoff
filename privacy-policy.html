@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Handoff - Privacy Policy</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 700px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.7;
+      color: #1a1a1a;
+    }
+    h1 { font-size: 24px; margin-bottom: 8px; }
+    h2 { font-size: 18px; margin-top: 28px; }
+    .date { color: #666; font-size: 14px; margin-bottom: 24px; }
+    ul { padding-left: 24px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Handoff - Privacy Policy</h1>
+  <p class="date">Last updated: April 10, 2026</p>
+
+  <h2>Overview</h2>
+  <p>Handoff is a browser extension that helps you carry conversation context from one AI chat session to a new one. Your privacy is important to us. This policy explains what data the extension accesses and how it is handled.</p>
+
+  <h2>Data Collection</h2>
+  <p><strong>Handoff does not collect, transmit, or store any personal data.</strong> The extension does not have any external servers, analytics, or tracking of any kind.</p>
+
+  <h2>What the Extension Accesses</h2>
+  <p>When you click the Handoff icon, the extension temporarily reads content from your current AI chat conversation on the active tab. Specifically:</p>
+  <ul>
+    <li>The last user message and assistant response in the conversation</li>
+    <li>The AI-generated summary response (after the extension sends a summary prompt)</li>
+  </ul>
+
+  <h2>How Data Is Used</h2>
+  <p>The conversation data read from the active tab is:</p>
+  <ul>
+    <li>Stored temporarily in local browser storage (<code>chrome.storage.local</code>) for the sole purpose of pasting it into a new chat tab</li>
+    <li>Automatically deleted from local storage once it has been pasted into the new chat</li>
+    <li>Never sent to any external server, API, or third party</li>
+  </ul>
+
+  <h2>User Settings</h2>
+  <p>Your custom summary prompt (if configured) is stored in <code>chrome.storage.sync</code> so it persists across browser sessions. This data stays within your browser and Chrome profile and is never transmitted externally.</p>
+
+  <h2>Host Permissions</h2>
+  <p>The extension requests access to the following domains solely to interact with the AI chat interfaces:</p>
+  <ul>
+    <li>claude.ai</li>
+    <li>chatgpt.com</li>
+    <li>gemini.google.com</li>
+    <li>perplexity.ai</li>
+  </ul>
+  <p>These permissions are required to read conversation content and inject text into the chat input. The extension does not access any other websites or data.</p>
+
+  <h2>Third Parties</h2>
+  <p>Handoff does not share any data with third parties. There are no ads, analytics, or external services integrated into the extension.</p>
+
+  <h2>Disclaimer</h2>
+  <p>This extension is provided "as is", without warranty of any kind, express or implied. The developer assumes no responsibility or liability for any issues, data loss, conversation loss, or unintended behavior arising from the use of this extension. Use at your own risk.</p>
+  <p>This extension is not affiliated with, endorsed by, or associated with Anthropic (Claude), OpenAI (ChatGPT), Google (Gemini), or Perplexity AI. All product names and trademarks are the property of their respective owners.</p>
+  <p>AI chat platforms may update their interfaces at any time, which could temporarily break the extension's functionality. The developer makes no guarantee of continued compatibility with any platform.</p>
+
+  <h2>Changes to This Policy</h2>
+  <p>If this policy is updated, the changes will be reflected on this page with an updated date.</p>
+
+  <h2>Contact</h2>
+  <p>If you have questions about this privacy policy, you can reach out via the extension's support page on the Chrome Web Store.</p>
+</body>
+</html>
